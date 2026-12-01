@@ -1685,6 +1685,8 @@ const campusImages = [
   '/images/image-7.jpg',
   '/images/image-8.jpg',
   '/images/image--9.jpg',
+  '/images/image-10.jpg',
+  '/images/image-11.jpg',
 ];
 
 const bullets = [
