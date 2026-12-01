@@ -1138,7 +1138,7 @@ export function ConferencePeople() {
             "
           >
             Explore the distinguished speakers, researchers,
-            and academic leaders participating in IC-NBITS 2027.
+            and academic leaders participating in IC-BD 2027.
           </p>
         </div>
 
