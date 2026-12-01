@@ -7,7 +7,7 @@ import { BookOpen } from 'lucide-react';
 export function PublicationOpportunities() {
   return (
     <section
-      id="publication"
+      id="publications"
       aria-labelledby="publication-opportunities-heading"
       className="px-4 py-10 sm:px-6 sm:py-12 md:px-8 lg:px-10"
       style={{ background: '#FFFCF7' }}
