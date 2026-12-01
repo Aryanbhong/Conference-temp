@@ -7,7 +7,7 @@ export const organisingCommittee = {
   patron: [
     {
       id: 'p1',
-      name: 'Rev. Fr. Jose Kuriedath',
+      name: 'Dr. Madhavi Dhole',
       role: 'Patron',
       designation: 'Director, SIES Group of Institutions',
       photo: null,
