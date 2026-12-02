@@ -863,7 +863,7 @@ export function CallForPapers() {
       >
         <SectionHeading
           title="Research tracks & topics"
-          subtitle="Submit original, unpublished research across five interdisciplinary tracks."
+          subtitle="Submit original, unpublished research across six interdisciplinary tracks."
           id="cfp-heading"
         />
 
